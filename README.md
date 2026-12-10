@@ -1,12 +1,24 @@
-# 化州字典 2.0.9
+# 化州字典 2.0.13
 
 化州文（化州话）字典 App：查字音、看字形、按词语校连读变调。纯本地运行，零权限，不联网。
 
-**下载：[化州字典 2.0.9 APK](https://github.com/don5lean3don4/huazhou-dict/releases/download/v2.0.9/huazhou-dict-2.0.9.apk)**
+**下载：[化州字典 2.0.13 APK](https://github.com/don5lean3don4/huazhou-dict/releases/download/v2.0.13/huazhou-dict-2.0.13.apk)**
 
-- 包名 `cn.dld.fayin`｜versionCode 29｜versionName 2.0.9
+- 包名 `cn.dld.fayin`｜versionCode 33｜versionName 2.0.13
 - 签名与 2.0.2 起一致，可直接覆盖安装，笔记与修改都保留
-- 大小 2.47 MB｜SHA-256 `e2c7506bf538e50cad61ac26d12554380b4fbb768c700989f26942c3130c062d`
+- 大小 2.49 MB｜SHA-256 `6f019afd7e02ec0dd00b796221d5d05238519b0a82961449e00d2b8bee44b55d`
+
+## 这一版改了什么
+
+**码表跟输入法 v9.23.4 同步**
+
+- 汉字 4,900 → **5,167**，字音 7,296 条，9,312 个音节
+- 补进董15 的 55 字、9.23.3 的 48 字、最后 145 个一级常用字（邓 dam3、叽 gei4、瓤 piu2…），常用字缺口清零
+- 「幕」归 `moak3`（屏幕 pem2-moak3）
+
+**词库**
+
+- 34,402 → **34,595** 条，新增 193 条带新字的常用词
 
 ## 这一版改了什么
 
