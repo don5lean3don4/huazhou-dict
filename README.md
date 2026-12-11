@@ -1,14 +1,31 @@
-# 化州字典 2.0.13
+# 化州字典 2.0.14
 
 化州文（化州话）字典 App：查字音、看字形、按词语校连读变调。纯本地运行，零权限，不联网。
 
-**下载：[化州字典 2.0.13 APK](https://github.com/don5lean3don4/huazhou-dict/releases/download/v2.0.13/huazhou-dict-2.0.13.apk)**
+**下载：[化州字典 2.0.14 APK](https://github.com/don5lean3don4/huazhou-dict/releases/download/v2.0.14/huazhou-dict-2.0.14.apk)**
 
-- 包名 `cn.dld.fayin`｜versionCode 33｜versionName 2.0.13
+- 包名 `cn.dld.fayin`｜versionCode 34｜versionName 2.0.14
 - 签名与 2.0.2 起一致，可直接覆盖安装，笔记与修改都保留
-- 大小 2.49 MB｜SHA-256 `6f019afd7e02ec0dd00b796221d5d05238519b0a82961449e00d2b8bee44b55d`
+- 大小 2.49 MB｜SHA-256 `c9c4724556e1a92360d3679674e7797b61d7160456491d02615cfc347036d85d`
 
 ## 这一版改了什么
+
+**码表跟董亮东17 / 输入法 9.23.5 同步**
+
+- 汉字 5,167，字音 7,296 条，9,312 个音节
+- 牺 归 `hei4`；兴 `heng4` = xīng、`heng1` = xìng，`hem1` 也带兴
+- 兴 字条 4 个读音：hem1 / hem4 / heng1 / heng4
+
+**词库**
+
+- 34,595 词全表校验，修掉 978 条「读音↔汉字」错配（muen/buen/guen 旧音节、没 mak3、78 条重算），现在 0 条错配
+- 补 22 条兴字词（高兴 gou4-heng1、兴趣 heng1-toui1、兴奋 heng4-fam2…）
+
+**字体**
+
+- `dictfont.woff2` 按 董亮东17 重出，18,701 码位
+
+## 2.0.13 版更新（历史）
 
 **码表跟输入法 v9.23.4 同步**
 
