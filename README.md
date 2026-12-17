@@ -6,7 +6,7 @@
 
 - 包名 `cn.dld.fayin`｜versionCode 36｜versionName 2.0.16
 - 签名与 2.0.2 起一致，可直接覆盖安装，笔记与修改都保留
-- 大小 2.47 MB｜SHA-256 `18cd60f30f2c13df982595c50d6d3a20369d5d02e2c0e2b288abcf374636e192`
+- 大小 2.48 MB｜SHA-256 `18cd60f30f2c13df982595c50d6d3a20369d5d02e2c0e2b288abcf374636e192`
 
 ## 这一版改了什么
 
