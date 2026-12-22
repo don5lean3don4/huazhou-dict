@@ -1,14 +1,25 @@
-# 化州字典 2.0.18
+# 化州字典 2.0.19
 
 化州文（化州话）字典 App：查字音、看字形、按词语校连读变调。纯本地运行，零权限，不联网。
 
-**下载：[化州字典 2.0.18 APK](https://github.com/don5lean3don4/huazhou-dict/releases/download/v2.0.18/huazhou-dict-2.0.18.apk)**
+**下载：[化州字典 2.0.19 APK](https://github.com/don5lean3don4/huazhou-dict/releases/download/v2.0.19/huazhou-dict-2.0.19.apk)**
 
-- 包名 `cn.dld.fayin`｜versionCode 38｜versionName 2.0.18
+- 包名 `cn.dld.fayin`｜versionCode 39｜versionName 2.0.19
 - 签名与 2.0.2 起一致，可直接覆盖安装，笔记与修改都保留
-- 大小 2.49 MB｜SHA-256 `a58e62e857ec5aa900aa0f19148a3d38f49a62bdfbf04a15a12830851cb8d85a`
+- 大小 2.50 MB｜SHA-256 `f65269d88e41609267993ef004ee2078f2870b54b66544dad23f1a2f2079285c`
 
 ## 这一版改了什么
+
+**语料同步输入法 v9.23.8：2/3 调位置规则**
+
+- 同一音节同时收在 2/3 调的 562 个字：多字词词首读 3 调，第二字及以后读 2 调，单字读 2 调
+- 例外只有两个：上楼 = `sean2-lau2`，楼上 = `lau3-sean3`
+- 34,599 条词里 5,403 条读音更新；上海 sean3-hoi5、人民 nyan3-mam2、字形 tei3-yem2、形成 yem3-sem2、变形 bin1-yem2、下楼 ha3-lau2、楼下 lau3-ha2
+- **形**补入 yem2 / yeng2（yem2、yeng2 行：赢营瀛蝇刑型形）
+- 变调表重建为 562 字 / 606 对，`nosandhi` 只留上楼、楼上；开关只对多字词词首 2→3
+- 首页字音数按实际字条显示 7,300
+
+## 2.0.18 版更新（历史）
 
 **自创字组按 1 形、2 形分开归属**
 
